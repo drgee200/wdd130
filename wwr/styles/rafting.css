@@ -13,6 +13,26 @@
     box-sizing: border-box;
 }
 
+header {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+}
+
+.navigation {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+}
+
+.navigation a {
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
 body {
     font-family: var(--body-font);
     color: var(--accent-color);
@@ -26,8 +46,7 @@ footer {
 }
 
 h1,
-h2,
-h3 {
+h2 {
     font-family: var(--heading-font);
     color: var(--primary-color);
 }
@@ -36,12 +55,8 @@ nav,
 p,
 section,
 article {
-    margin: 10px;
+    margin: 5px;
     padding: 5px;
-}
-
-.socialmedia a {
-    text-decoration: none;
 }
 
 .hero {
@@ -52,6 +67,7 @@ article {
     display: block;
     width: 100%;
     height: auto;
+    border: 1px solid var(--accent-color);
 }
 
 h1 {
@@ -84,5 +100,41 @@ h1 {
     opacity: 100%;
     border: 1px solid black;
     box-shadow: 10px 0px 20px var(--primary-color);
+}
 
+h2 {
+    text-align: center;
+}
+
+.adventure {
+    display: flex;
+    justify-content: space-between;
+}
+
+figcaption {
+    text-align: center;
+}
+
+section {
+    border: .5px solid rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    border: .5px solid rgba(0, 0, 0, 0.1);
+}
+
+.socialmedia {
+    display: flex;
+    grid-column: 3/4;
+    justify-content: space-around;
+    text-decoration: none;
+}
+
+footer p {
+    display: flex;
+    flex-wrap: nowrap;
+    grid-column: 1/3;
 }
