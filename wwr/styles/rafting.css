@@ -108,7 +108,7 @@ h2 {
 
 .adventure {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 
 figcaption {
@@ -140,4 +140,9 @@ footer p {
     display: flex;
     flex-wrap: nowrap;
     grid-column: 1/3;
+}
+
+article p {
+    text-align: center;
+    
 }
